@@ -117,7 +117,7 @@
 
                 <details class="faq">
                     <summary>Wie bereite ich mich am besten vor?</summary>
-                    <p>Zuerst <a href="#anmeldung">meldet ihr euch an</a>, dann ist euch ein Platz sicher. Danach das Wichtigste: <span class="hl">Richte dir rechtzeitig einen KI-Assistenten ein.</span> Die kostenlosen Studierenden-Zugänge brauchen bis zu einer Woche, bis sie freigeschaltet sind (siehe <a href="#ki">KI-Assistent einrichten</a>). Danach arbeitest du die Checkliste unter <span class="hl">Vorbereitung</span> durch: Laptop und Kabel einpacken, Entwicklungsumgebung installieren und einmal ein Testprogramm kompilieren. Dann kannst du am Abend direkt loslegen.</p>
+                    <p>Zuerst <a href="#anmeldung">meldet ihr euch an</a>, dann ist euch ein Platz sicher. Danach das Wichtigste: <span class="hl">Richte dir vorab einen KI-Assistenten ein.</span> Chat AI der Academic Cloud kannst du sofort nutzen. Die Studierenden-Angebote von GitHub Copilot und Gemini brauchen dagegen bis zu einer Woche, bis sie freigeschaltet sind (siehe <a href="#ki">KI-Assistent einrichten</a>). Danach arbeitest du die Checkliste unter <span class="hl">Vorbereitung</span> durch: Laptop und Kabel einpacken, Entwicklungsumgebung installieren und einmal ein Testprogramm kompilieren. Dann kannst du am Abend direkt loslegen.</p>
                 </details>
 
                 <details class="faq">
@@ -137,7 +137,7 @@
 
                 <details class="faq">
                     <summary>Was kostet die Teilnahme?</summary>
-                    <p>Für <span class="hl">Snacks und Getränke ist gesorgt</span>. Kosten entstehen höchstens für einen KI-Assistenten. Keine Lizenz? Kein Problem: Als Studierende*r bekommst du <span class="hl">Chat AI der Academic Cloud</span> (unsere Empfehlung), GitHub Copilot und Gemini kostenlos. Du musst es nur <span class="hl">rechtzeitig beantragen</span>. Alles dazu und was ein Abo sonst kostet, steht unten unter <a href="#ki">KI-Assistent einrichten</a>.</p>
+                    <p>Für <span class="hl">Snacks und Getränke ist gesorgt</span>. Kosten entstehen höchstens für einen KI-Assistenten. Keine Lizenz? Kein Problem: Als Studierende*r bekommst du <span class="hl">Chat AI der Academic Cloud</span> (unsere Empfehlung), GitHub Copilot und Gemini kostenlos. Copilot und Gemini musst du nur <span class="hl">rechtzeitig beantragen</span>. Alles dazu und was ein Abo sonst kostet, steht unten unter <a href="#ki">KI-Assistent einrichten</a>.</p>
                 </details>
 
                 <details class="faq contact">
@@ -205,8 +205,8 @@ framework = arduino</pre>
                         <p class="hint">Die <a href="https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/" target="_blank">Getting-Started-Seite von Seeed</a> erklärt Pins und Upload. Tipp: Lässt sich das Board nicht flashen, beim Einstecken die <span class="hl">BOOT</span>-Taste gedrückt halten.</p>
                     </li>
                     <li>
-                        <label><input type="checkbox" data-key="ai"><span class="box" aria-hidden="true"></span>KI-Assistent einrichten (empfohlen, mind. 1 Woche vorher!)</label>
-                        <p class="hint"><span class="warn">Wichtigster Punkt:</span> Die kostenlosen Zugänge für Studierende brauchen bis zu einer Woche. Unsere Empfehlung ist <span class="hl">Chat AI der Academic Cloud</span> mit der VS-Code-Erweiterung Continue. Die Anleitung mit fertiger Konfiguration steht direkt unten unter <a href="#ki">KI-Assistent einrichten</a>.</p>
+                        <label><input type="checkbox" data-key="ai"><span class="box" aria-hidden="true"></span>KI-Assistent einrichten (empfohlen)</label>
+                        <p class="hint"><span class="warn">Wichtigster Punkt:</span> Unsere Empfehlung ist <span class="hl">Chat AI der Academic Cloud</span> mit der VS-Code-Erweiterung Continue, den Schlüssel bekommst du sofort. Willst du stattdessen GitHub Copilot oder Gemini für Studierende, beantrage sie mind. 1 Woche vorher. Die Anleitung mit fertiger Konfiguration steht direkt unten unter <a href="#ki">KI-Assistent einrichten</a>.</p>
                     </li>
                     <li>
                         <label><input type="checkbox" data-key="ideas"><span class="box" aria-hidden="true"></span>Optional: Hardware-Liste anschauen und Ideen sammeln</label>
@@ -223,8 +223,6 @@ framework = arduino</pre>
             <div class="doc" data-anim="print">
                 <h2># KI-Assistent einrichten</h2>
                 <p>Ein KI-Assistent ist beim Hackathon <span class="hl">sehr empfohlen</span>. Er hilft dir beim Programmieren, erklärt Datenblätter und findet Fehler.</p>
-                <p class="alert"><span class="warn">[ WARN ]</span> Die kostenlosen Zugänge für Studierende müssen erst bestätigt werden. Das kann <span class="hl">bis zu einer Woche</span> dauern. Beantrage sie also rechtzeitig! Sonst musst du dir ein Abo kaufen, was aber auch kein Problem ist.</p>
-
                 <h2>## 1. Empfohlen: Chat AI der Academic Cloud</h2>
                 <p><a href="https://chat-ai.academiccloud.de/" target="_blank">Chat AI</a> ist ein KI-Dienst für Hochschulen, betrieben von der GWDG auf Servern in Deutschland. Für Studierende ist er <span class="hl">kostenlos</span>. Mit deinem Hochschulkonto kannst du ihn sofort im Browser nutzen. Mit einem eigenen API-Schlüssel bindest du ihn direkt in VS Code ein, ganz ohne Hin- und Herkopieren.</p>
 
@@ -298,6 +296,7 @@ models:
                 <p class="dim">Welche Modelle es gerade gibt, zeigt der Test aus Schritt 2. Modelle wie <span class="hl">gemma-4-31b-it</span> oder <span class="hl">qwen3.8-27b</span> verstehen auch Bilder, z.B. ein Foto von deinem Steckbrett. Mehr dazu in der <a href="https://docs.hpc.gwdg.de/services/ai-services/coco/index.html" target="_blank">Doku der GWDG</a>.</p>
 
                 <h2>## 2. Weitere kostenlose Zugänge für Studierende</h2>
+                <p class="alert"><span class="warn">[ WARN ]</span> Diese Studierenden-Angebote müssen erst bestätigt werden. Das kann <span class="hl">bis zu einer Woche</span> dauern. Beantrage sie also rechtzeitig! Sonst musst du dir ein Abo kaufen, was aber auch kein Problem ist.</p>
                 <ul class="offers">
                     <li><span class="hl">GitHub Copilot</span>: Bei <a href="https://education.github.com/discount_requests/application" target="_blank">GitHub Education</a> als Studierende*r verifizieren (am besten mit Hochschul-Mail und Studienbescheinigung), dann unter <a href="https://github.com/settings/education/benefits" target="_blank">github.com/settings/education/benefits</a> Copilot aktivieren. <a href="https://docs.github.com/de/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students" target="_blank">Anleitung</a></li>
                     <li><span class="hl">Google Gemini</span>: Ein Jahr Google AI Plus kostenlos über <a href="https://gemini.google/de/students/" target="_blank">gemini.google/de/students</a>. Das Angebot gilt bis 31.12.2026. Du brauchst eine Zahlungsmethode, also danach rechtzeitig kündigen.</li>
